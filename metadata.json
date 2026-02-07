@@ -1,0 +1,5 @@
+{
+  "name": "Marlyn Predictions",
+  "description": "A professional-grade soccer match analysis and prediction platform powered by Gemini AI. It provides deep statistical insights, real-time team form tracking, and probabilistic forecasting to assist in identifying high-value betting opportunities.",
+  "requestFramePermissions": []
+}
